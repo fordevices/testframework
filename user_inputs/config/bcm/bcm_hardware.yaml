@@ -1,0 +1,23 @@
+stub_mode: false
+
+can:
+  interface: socketcan
+  channel: vcan0
+  bitrate: 500000
+  heartbeat_id: 0x710
+  version_request_id: 0x7DF
+  version_response_id: 0x7E8
+  diag_request_id: 0x726
+  diag_response_id: 0x72E
+  response_timeout_s: 1.0
+
+ecu:
+  type: bcm
+  variant: hardware
+  boot_timeout_s: 10.0
+  power_stabilise_s: 0.5
+
+psu:
+  voltage: 12.6
+  port: /dev/ttyUSB0
+  baudrate: 9600

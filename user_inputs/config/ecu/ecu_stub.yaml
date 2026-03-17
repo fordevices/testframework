@@ -1,0 +1,20 @@
+stub_mode: true
+
+can:
+  interface: socketcan
+  channel: vcan0
+  bitrate: 500000
+  heartbeat_id: 0x700
+  version_request_id: 0x7DF
+  version_response_id: 0x7E8
+
+ecu:
+  type: ecu
+  variant: stub
+  boot_timeout_s: 5.0
+  power_stabilise_s: 0.0
+
+psu:
+  voltage: 12.6
+  port: /dev/ttyUSB0
+  baudrate: 9600

@@ -1,0 +1,11 @@
+robotframework==6.1.1
+robotframework-pabot==2.18.0
+robotframework-robocop==4.2.2
+pytest==7.4.4
+pytest-cov==4.1.0
+python-can==4.3.1
+scapy==2.5.0
+pyserial==3.5
+pyyaml==6.0.1
+colorlog==6.8.0
+cantools==39.4.3
